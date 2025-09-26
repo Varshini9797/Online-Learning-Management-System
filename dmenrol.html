@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DATABASE MANAGEMENT|ENROLL</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+        <div class="logo">
+        <img src="./img/OIP (4).webp" alt="lms Logo">
+        <h1 class="lms">ONLINE LEARNING MANAGEMENT SYSTEM(LMS)</h1>
+        <nav class="nav">
+            <a href="home.html">Home</a>
+            <a href="course.html">Course</a>
+            <a href="forum.html">Forum</a>
+            <!-- <a href="login.html">Login</a>
+            <a href="signup.html">Signup</a> -->
+        </nav>
+        </div>
+</header>
+
+    <main>
+        <h1 id="eight">Database Management Basics</h1>
+        <div class="python-container">
+
+        <div class="content-box">
+           <h2>Introduction</h2>
+            <p>
+                Database Management Systems (DBMS) store, organize, and manage data efficiently. 
+      SQL is used to interact with databases.
+        </div>
+
+        <div class="content-box">
+           <h2>SQL Basics</h2>
+            <p>
+                SQL (Structured Query Language) is used to manage data in relational databases.
+            </p>
+            <pre>
+CREATE TABLE Students (
+  id INT PRIMARY KEY,
+  name VARCHAR(50),
+  age INT
+);
+
+INSERT INTO Students VALUES (1, 'Alice', 20);
+SELECT * FROM Students;
+            </pre>
+        </div>
+
+        <div class="content-box">
+          <h2>Database Design</h2>
+            <p>
+                Database design includes creating tables, relationships, and constraints 
+      to ensure data integrity.
+            </p>
+            <pre>
+CREATE TABLE Courses (
+  course_id INT PRIMARY KEY,
+  course_name VARCHAR(50)
+);
+
+ALTER TABLE Students 
+ADD course_id INT REFERENCES Courses(course_id);
+            </pre>
+        </div>
+    </div>
+        <div class="buttons">
+        <a href="course.html"><button class="btn">Back to Courses</button></a>
+        <a href="dmquiz.html"><button class="btn">Quiz</button></a>
+        </div>
+    </main>
+
+<footer>
+        <div>
+        <nav class="footer-nav">
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        </div>
+        © 2025 Learning Management System (LMS) | Designed for Student Success | Learn • Grow • Achieve
+</footer>
+</body>
+</html>
